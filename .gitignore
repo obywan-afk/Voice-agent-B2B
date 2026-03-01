@@ -1,0 +1,14 @@
+Masterplan.md
+System-Architecture.md
+Chronological-Integration-Steps.md
+node_modules
+.next
+.turbo
+dist
+coverage
+.env
+.env.local
+.env.*.local
+pnpm-lock.yaml
+yarn.lock
+package-lock.json

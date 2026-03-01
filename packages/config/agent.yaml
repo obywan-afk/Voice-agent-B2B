@@ -1,0 +1,36 @@
+agent:
+  name: everlast-sales-agent
+  voice_provider: retell
+  conversation_style:
+    tone: consultative
+    pacing: concise
+    response_length: short
+  qualification:
+    required_fields:
+      - need_fit
+      - authority
+      - budget
+      - timeline
+  scoring:
+    weights:
+      need_fit: 30
+      authority: 25
+      budget: 20
+      timeline: 15
+      technical_fit_or_stack: 10
+    grades:
+      A:
+        min: 80
+        max: 100
+      B:
+        min: 55
+        max: 79
+      C:
+        min: 0
+        max: 54
+  fallback:
+    no_slots_available:
+      actions:
+        - offer_callback
+        - offer_email_followup
+        - widen_date_range
